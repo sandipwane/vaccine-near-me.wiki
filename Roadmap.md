@@ -1,0 +1,4 @@
+- Add State, District, and Pin Code Finder
+- Link Backend API's
+- Send Email's using SES
+- Make website mobile-first (responsive)
